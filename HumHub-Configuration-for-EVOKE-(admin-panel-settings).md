@@ -1,1 +1,0 @@
-Default Language to Spanish
