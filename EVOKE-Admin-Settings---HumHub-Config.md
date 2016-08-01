@@ -5,3 +5,7 @@ Under "basics", uncheck "Show sharing panel on dashboard"
 Under "design", set name formatting to username  
 
 File upload size limits; make sure they accommodate smart phone file sizes (<5mb?)
+
+Server Timezone
+
+Default space to "Base de operaciones Soacha"
