@@ -9,3 +9,5 @@ File upload size limits; make sure they accommodate smart phone file sizes (<5mb
 Server Timezone
 
 Default space to "Base de operaciones Soacha"
+
+Ability for players to invite by email when setting up accounts. Admin > Authentication. Turn off once everyone is in?
