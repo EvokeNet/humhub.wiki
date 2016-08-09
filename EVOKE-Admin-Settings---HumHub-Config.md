@@ -13,3 +13,5 @@ Default space to "Base de operaciones Soacha"
 Ability for players to invite by email when setting up accounts. Admin > Authentication. Turn off once everyone in Soacha is successfully onboarded (they can join normally later if they want to)
 
 Make sure Group ID is not included on sign up form.
+
+Add logo
