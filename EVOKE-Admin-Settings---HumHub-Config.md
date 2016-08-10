@@ -24,3 +24,5 @@ Admin user group to users in authentication
 Add logo
 
 Make sure the create team call to action is present.
+
+Confirm appropriate data references for game mechanics (power points for example)
