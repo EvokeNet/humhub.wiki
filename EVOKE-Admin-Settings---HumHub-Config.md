@@ -26,3 +26,5 @@ Add logo
 Make sure the create team call to action is present.
 
 Confirm appropriate data references for game mechanics (power points for example)
+
+Upload all power and super power icons.
