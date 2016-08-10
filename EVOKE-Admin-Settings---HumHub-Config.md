@@ -1,6 +1,9 @@
+Make modules directory writable "/home/ubuntu/humhub/protected/modules is not writeable!"
+
 Under "basics", set Default Language to Spanish 
 
-Under "basics", uncheck "Show sharing panel on dashboard"
+Under "basics", uncheck "Show sharing panel on dashboard", "Show introduction tour"
+Check "Show user profile post on dashboard" 
 
 Under "design", set name formatting to username  
 
@@ -8,11 +11,15 @@ File upload size limits; make sure they accommodate smart phone file sizes (<5mb
 
 Server Timezone
 
-Default space to "Base de operaciones Soacha"
+Under basics, Default space to "Base de operaciones Soacha"
 
 Ability for players to invite by email when setting up accounts. Admin > Authentication. Turn off once everyone in Soacha is successfully onboarded (they can join normally later if they want to)
 
+Turn off anonymous users can register.
+
 Make sure Group ID is not included on sign up form.
+
+Admin user group to users in authentication
 
 Add logo
 
