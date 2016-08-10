@@ -15,3 +15,5 @@ Ability for players to invite by email when setting up accounts. Admin > Authent
 Make sure Group ID is not included on sign up form.
 
 Add logo
+
+Make sure the create team call to action is present.
