@@ -30,3 +30,5 @@ Confirm appropriate data references for game mechanics (power points for example
 Upload all power and super power icons.
 
 Confirm point leveling in Admin / Powers / {power} / Update Power: Improve Multiplier and Improve Offset
+
+update base of operations permissions so members cannot invite others.
