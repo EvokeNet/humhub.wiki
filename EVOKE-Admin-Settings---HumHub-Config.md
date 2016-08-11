@@ -13,7 +13,7 @@ Server Timezone
 
 Under basics, Default space to "Base de operaciones Soacha"
 
-Ability for players to invite by email when setting up accounts. Admin > Authentication. Turn off once everyone in Soacha is successfully onboarded (they can join normally later if they want to)
+Turn off ability for players to invite by email when setting up accounts. Admin > Authentication. 
 
 Turn off anonymous users can register.
 
