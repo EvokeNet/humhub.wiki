@@ -34,3 +34,4 @@ Confirm point leveling in Admin / Powers / {power} / Update Power: Improve Multi
 update base of operations permissions so members cannot invite others.
 
 if a wiki is used on the base of operations, set permissions for users such that they can not add/edit/delete.
+
