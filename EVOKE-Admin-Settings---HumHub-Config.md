@@ -28,3 +28,5 @@ Make sure the create team call to action is present.
 Confirm appropriate data references for game mechanics (power points for example)
 
 Upload all power and super power icons.
+
+Confirm point leveling in Admin / Powers / {power} / Update Power: Improve Multiplier and Improve Offset
