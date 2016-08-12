@@ -35,3 +35,5 @@ update base of operations permissions so members cannot invite others.
 
 if a wiki is used on the base of operations, set permissions for users such that they can not add/edit/delete.
 
+make sure evokation settings are turned off in admin / evoke settings
+
