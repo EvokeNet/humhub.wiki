@@ -40,6 +40,8 @@ make sure evokation settings are turned off in admin / evoke settings
 make sure team content default is public
 /admin/spaces/space settings/default content visibility = public
 
+*** If content visibility is changed from private to public, only newly submitted content is visible ***
+
 space default join policy to invite only
 
 
