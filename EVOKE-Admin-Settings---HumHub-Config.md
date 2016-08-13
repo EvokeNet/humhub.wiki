@@ -37,3 +37,7 @@ if a wiki is used on the base of operations, set permissions for users such that
 
 make sure evokation settings are turned off in admin / evoke settings
 
+make sure team content default is public
+
+
+
