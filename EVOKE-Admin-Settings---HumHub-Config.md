@@ -45,3 +45,4 @@ make sure team content default is public
 space default join policy to invite only
 
 
+enter prizes and 'week of' date
