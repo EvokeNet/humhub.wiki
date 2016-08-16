@@ -19,7 +19,7 @@ Turn off anonymous users can register.
 
 Make sure Group ID is not included on sign up form.
 
-Admin user group to users in authentication
+Make sure default user group is users in authentication
 
 Add logo
 
