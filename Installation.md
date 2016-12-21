@@ -49,13 +49,15 @@ Create these files and add them to `humhub_folder/protected/config/`:
 - Choose your language and click on `Next`
 - You should see the System Check view, correct the issues and click on `Check Again` until you're able to click on `Next`
 - Configure your database (`TODO: Database Configuration guide`) and click on `Next`
-- Name your Evoke and click on "Next"
+- Name your Evoke and click on `Next`
 - Configuration: Choose `Skip this step, I want to set up everything manually` and click on `Next`
 - Set your admin account data and click on `Create Admin Account`
 - Example Contents: Uncheck `Set up example content`
 - Done! Sign in to continue the Evoke Installation
 
 ## 4. Modules Order
+- Access Administration page, then click on `Modules`
+- Enable one by one:
 1. MultiLanguage
 2. Matching
 3. Powers
