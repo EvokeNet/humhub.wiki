@@ -9,6 +9,8 @@
 Type in your command line: 
 `git clone git@github.com:EvokeNet/humhub.git folder_name`
 
+_`folder_name` must be replaced by your humhub folder name_
+
 ## 2. Default Config Files
 Create these files and add them to `humhub_folder/protected/config/`:
 
@@ -55,20 +57,29 @@ Create these files and add them to `humhub_folder/protected/config/`:
 - Example Contents: Uncheck `Set up example content`
 - Done! Sign in to continue the Evoke Installation
 
+### System Check common issues:
+- Permissions: Access in the command line the folder where your humhub folder is located and type this command: 
+`sudo chmod -R 777 folder_name`
+
+_`folder_name` must be replaced by your humhub folder name_
+
 ## 4. Modules Order
 - Access Administration page, then click on `Modules`
 - Enable one by one:
-1. MultiLanguage
-2. Matching
-3. Powers
-4. Graphic Novel
+
+1. Evoke MultiLanguage
+2. Evoke Matching
+3. Evoke Powers
+4. Evoke Graphic Novel
 5. Coin
-6. Teams
-7. Achievements
-8. Marketplace
-9. Stats
-10. Static Pages for Static Content
-11. Prizes
-12. Missions
+6. Evoke Teams
+7. Evoke Achievements
+8. Evoke Marketplace
+9. Evoke Stats
+10. Evoke Static Pages for Static Content
+11. Evoke Prizes
+12. Evoke Missions
 
 ## 5. Change Humhub Design Theme
+- Access Administration page, then click on `Design`
+- Change Theme for Evoke and save it
