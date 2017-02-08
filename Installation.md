@@ -4,7 +4,7 @@
 3. Humhub default installation
 4. Enable Evoke Modules in order
 5. Change Humhub design theme for Evoke
-6. Configure HumHub content
+6. Additional Setup
 
 ## 1. Clone Evoke
 Type in your command line: 
@@ -85,7 +85,7 @@ _`folder_name` must be replaced by your humhub folder name_
 - Access Administration page, then click on `Design`
 - Change Theme for Evoke and save it
 
-## 6. Configure HumHub
+## 6. Additional Setup
 1. Ensure the initial flow (survey success page) references the correct default space guid
 2. Confirm email settings are correct (email sender, email subject line)
 3. Add hidden profile fields via admin for tracking data, such as student id. Set to hidden.
