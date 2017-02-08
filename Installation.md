@@ -90,3 +90,5 @@ _`folder_name` must be replaced by your humhub folder name_
 2. Confirm email settings are correct (email sender, email subject line)
 3. Add hidden profile fields via admin for tracking data, such as student id. Set to hidden.
 4. Update hard-coded content. Some content is hard-coded: update email file, messages during onboarding, and survey success text.
+5. Make sure new players have to read the novel content & complete the survey (setting in admin)
+6. Add reference documents to library (how-to, evokation template, etc.)
