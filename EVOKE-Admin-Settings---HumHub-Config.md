@@ -15,8 +15,6 @@ Under basics, Default space to "Base de operaciones Soacha"
 
 Turn off ability for players to invite by email when setting up accounts. Admin > Authentication. 
 
-Turn off anonymous users can register.
-
 Make sure Group ID is not included on sign up form.
 
 Make sure default user group is users in authentication
