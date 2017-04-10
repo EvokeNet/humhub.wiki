@@ -18,35 +18,35 @@ Make sure you are on the `stable` branch before continuing (this is vanilla humh
 Create these files and add them to `humhub_folder/protected/config/`:
 
 ### 2.1 common.php
-`<?php`
+    <?php
 
-`return [`
-`];`
+      return [
+    ];
 
 ### 2.2 console.php
-`<?php`
+    <?php
 
-`return [`
-`];`
+      return [
+    ];
 
 ### 2.3 dynamic.php
-`<?php`
+    <?php
 
-`return [`
-`];`
+      return [
+    ];
 
 ### 2.4 web.php
-`<?php`
+    <?php
 
-`return [`
-	 `'modules' => [`
-	    `'gii' => [`
-	        `'class' => 'yii\gii\Module',`
-	        `'allowedIPs' => ['127.0.0.1',  '::1', '192.168.1.*'],`
-	    `],`
-	`]`
+      return [
+       'modules' => [
+	  'gii' => [
+	    'class' => 'yii\gii\Module',
+	    'allowedIPs' => ['127.0.0.1',  '::1', '192.168.1.*'],
+	],
+      ]
 
-`];`
+  ];
 
 ## 3. Humhub Default Installation
 - Follow the instructions [here](https://www.humhub.org/docs/guide-admin-installation.html) to install humhub on your server
