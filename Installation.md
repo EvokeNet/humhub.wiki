@@ -12,6 +12,8 @@ Type in your command line:
 
 _`folder_name` must be replaced by your humhub folder name_
 
+Make sure you are on the `stable` branch before continuing (this is vanilla humhub).
+
 ## 2. Default Config Files
 Create these files and add them to `humhub_folder/protected/config/`:
 
@@ -47,12 +49,13 @@ Create these files and add them to `humhub_folder/protected/config/`:
 `];`
 
 ## 3. Humhub Default Installation
+- Follow the instructions [here](https://www.humhub.org/docs/guide-admin-installation.html) to install humhub on your server
 - Access your humhub url
 - You should see the Humhub installation wizard
 - Choose your language and click on `Next`
 - You should see the System Check view, correct the issues and click on `Check Again` until you're able to click on `Next`
-- Configure your database (`TODO: Database Configuration guide`) and click on `Next`
-- Name your Evoke and click on `Next`
+- Configure your database (Ensure it has the same name and user you created in the above installation guide) and click on `Next`
+- Name your app Evoke and click on `Next`
 - Configuration: Choose `Skip this step, I want to set up everything manually` and click on `Next`
 - Set your admin account data and click on `Create Admin Account`
 - Example Contents: Uncheck `Set up example content`
@@ -78,8 +81,9 @@ _`folder_name` must be replaced by your humhub folder name_
 8. Evoke Marketplace
 9. Evoke Stats
 10. Evoke Static Pages for Static Content
-11. Evoke Prizes
-12. Evoke Missions
+11. Evoke Marketplace
+12. Evoke Alliances
+13. Evoke Missions
 
 ## 5. Change Humhub Design Theme
 - Access Administration page, then click on `Design`
