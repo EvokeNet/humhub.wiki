@@ -46,7 +46,7 @@ Create these files and add them to `humhub_folder/protected/config/`:
 	],
       ]
 
-  ];
+    ];
 
 ## 3. Humhub Default Installation
 - Follow the instructions [here](https://www.humhub.org/docs/guide-admin-installation.html) to install humhub on your server
