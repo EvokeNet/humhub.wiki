@@ -81,9 +81,8 @@ _`folder_name` must be replaced by your humhub folder name_
 8. Evoke Marketplace
 9. Evoke Stats
 10. Evoke Static Pages for Static Content
-11. Evoke Marketplace
-12. Evoke Alliances
-13. Evoke Missions
+11. Evoke Alliances
+12. Evoke Missions
 
 ## 5. Change Humhub Design Theme
 - Access Administration page, then click on `Design`
