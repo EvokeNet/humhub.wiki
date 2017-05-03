@@ -74,15 +74,16 @@ _`folder_name` must be replaced by your humhub folder name_
 1. Evoke MultiLanguage
 2. Evoke Matching
 3. Evoke Powers
-4. Evoke Graphic Novel
-5. Coin
-6. Evoke Teams
-7. Evoke Achievements
-8. Evoke Marketplace
-9. Evoke Stats
-10. Evoke Static Pages for Static Content
-11. Evoke Alliances
-12. Evoke Missions
+4. Coin
+5. Evoke Teams
+6. Evoke Achievements
+7. Evoke Marketplace
+8. Evoke Missions
+9. Evoke Library
+10. Evoke Stats
+11. Evoke Static Pages for Static Content
+12. Evoke Alliances
+13. Evoke Graphic Novel
 
 ## 5. Change Humhub Design Theme
 - Access Administration page, then click on `Design`
