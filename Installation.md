@@ -89,7 +89,12 @@ _`folder_name` must be replaced by your humhub folder name_
 - Access Administration page, then click on `Design`
 - Change Theme for Evoke and save it
 
-## 6. Additional Setup
+## 6. Set Up User Groups
+You will also need to create a user group for mentors for certain Evoke features to work.
+To do this, go to the admin panel, then click `Groups` and `Create new group`.
+The Mentors group *MUST* be called `Mentors` for the Evoke modules to properly locate it.
+
+## 7. Additional Setup
 1. Ensure the initial flow (survey success page) references the correct default space guid
 2. Confirm email settings are correct (email sender, email subject line)
 3. Add hidden profile fields via admin for tracking data, such as student id. Set to hidden.
